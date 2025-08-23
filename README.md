@@ -48,8 +48,8 @@ house_price_prediction/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/telco_churn_prediction.git
-cd telco_churn_prediction
+git clone https://github.com/dhani-077/house-price-prediction.git
+cd house-price-prediction
 ```
 
 2. Create and activate a virtual environment:
@@ -90,7 +90,7 @@ model_params:
 
 1. Place your data file in the data directory:
 ```bash
-cp path/to/your/TelcoCustomerChurn.csv data/
+cp path/to/your/train.csv data/
 ```
 
 2. Run the training pipeline:
@@ -160,3 +160,4 @@ pytest tests/
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
